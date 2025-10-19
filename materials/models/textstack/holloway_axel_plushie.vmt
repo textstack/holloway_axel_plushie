@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/textstack/holloway_axel_plushie"
+	
+	$rimlight 1
+	$rimlightboost "0.4"
+	$rimlightexponent 1
+
+	$model 1
+}
